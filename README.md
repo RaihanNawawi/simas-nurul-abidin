@@ -6,8 +6,8 @@ Website Masjid Jami' Nurul Abidin yang dikembangkan sebagai pusat informasi digi
 
 - **Project Type:** Website / Information System
 - **Project Stage:** MVP
-- **Project Status:** Completed
-- **Current Phase:** Blitzkrieg Phase
+- **Project Status:** In Progress
+- **Current Phase:** Marketing Activation & Information Distribution
 - **Development Approach:** Rapid Development & Iterative Refinement
 - **Deployment:** [Website Masjid Jami' Nurul Abidin](https://nurulabidinbatam.vercel.app/)
 
@@ -17,7 +17,7 @@ Website Masjid Jami' Nurul Abidin yang dikembangkan sebagai pusat informasi digi
 - Memperkenalkan profil dan aktivitas masjid.
 - Menyampaikan informasi kebutuhan masjid.
 - Mempermudah masyarakat mengetahui cara berdonasi dan berkontribusi.
-- Mendukung publikasi informasi melalui media sosial.
+- Mendukung publikasi dan distribusi informasi melalui media sosial.
 
 ## Core Features
 
@@ -39,51 +39,68 @@ Website Masjid Jami' Nurul Abidin yang dikembangkan sebagai pusat informasi digi
 
 ## Project Status
 
-**Status:** Completed  
-**Completed Phase:** Blitzkrieg Phase  
-**Last Updated:** November 30, 2026
+- **Status:** In Progress
+- **Current Phase:** Marketing Activation & Information Distribution
+- **Current Sprint Period:** December 5–10, 2026
+- **Last Updated:** December 5, 2026
 
-### Sprint Progress
+### Current Phase: Marketing Activation & Information Distribution
 
-- [x] Day 1 — Understand & Build
-- [x] Day 2 — Rapid Development & Refinement
-- [x] Day 3 — Ship & Validate
-- [x] Day 4 — Sprint Closure & Knowledge Transfer
+**Objective:** Menyiapkan dan mengaktifkan ekosistem pemasaran digital masjid melalui strategi pemasaran, perencanaan konten, identifikasi kebutuhan resource, persiapan kanal digital, dan publikasi awal.
 
-### Completed Activities
+**Current Priorities**
 
-- [x] Pengembangan dan deployment website MVP.
-- [x] Refinement tampilan dan responsivitas website.
-- [x] Optimasi aset gambar dan perbaikan ikon.
-- [x] Pengujian fungsi dasar dan tampilan pada desktop, tablet, dan mobile.
-- [x] Pembuatan konsep dan mockup media sosial.
-- [x] Demonstrasi website dan mockup kepada Pak Nur.
-- [x] Transkripsi dan verifikasi rekaman diskusi stakeholder.
-- [x] Analisis feedback dan kebutuhan stakeholder.
-- [x] Sprint Result & Evaluation.
-- [x] Penyusunan Project Handover.
-- [x] Identifikasi dokumentasi yang perlu diperbarui dalam Project Master Blueprint (PMB).
+| Period | Focus | Expected Output |
+|---|---|---|
+| Dec 5–6 | Strategy & Planning | Marketing Strategy & Content Plan |
+| Dec 7 | Resource Identification | Resource Requirement List |
+| Dec 8 | Channel & Workflow Preparation | Channel Readiness & Content Workflow |
+| Dec 9 | Content Production | Initial Content |
+| Dec 10 | Publication & Evaluation | Initial Publication / Readiness & Sprint Evaluation |
 
-### Next Phase
+**Execution Principles**
 
-**Marketing Activation & Information Distribution**
+- Menentukan strategi dan prioritas sebelum produksi.
+- Mengidentifikasi resource berdasarkan kebutuhan konten, bukan asumsi awal.
+- Mengonsolidasikan kebutuhan informasi dan aset untuk disampaikan kepada Pak Nur.
+- Menjalankan pekerjaan secara paralel jika memungkinkan.
+- Memulai produksi dan publikasi segera setelah konten siap.
+- Menjaga validitas informasi sebelum publikasi.
+- Menyesuaikan roadmap dengan kondisi aktual tanpa mengubah objective utama.
 
-Fokus pengembangan berikutnya:
+### Next Priorities
 
-1. **Asset & Information Collection** — Mengumpulkan logo, foto, video, QRIS resmi, dan informasi masjid yang telah diverifikasi.
-2. **Social Media Activation** — Memastikan kepemilikan dan akses akun media sosial resmi.
-3. **Content Planning** — Menyusun strategi dan kalender publikasi konten.
-4. **Team Coordination** — Mengatur sumber daya dan tanggung jawab dokumentasi serta publikasi.
-5. **Information Distribution** — Memulai publikasi dan mengevaluasi jangkauan serta efektivitas informasi.
+- Melanjutkan produksi dan distribusi konten.
+- Mengembangkan konsistensi publikasi media sosial.
+- Mengoptimalkan hubungan antara website dan kanal media sosial.
+- Mengevaluasi efektivitas distribusi informasi.
+- Menyempurnakan workflow berdasarkan pengalaman operasional.
 
-**Documentation Note:** Hasil analisis stakeholder, kandidat requirement, keputusan sementara, dan daftar pembaruan PMB telah dicatat dalam Project Handover. Integrasi ke PMB akan dilakukan pada tahap dokumentasi berikutnya.
+### Pending & Deferred Items
+
+- Konfirmasi kepemilikan dan akses akun media sosial.
+- Konfirmasi pengelola dan tanggung jawab operasional kanal digital.
+- Informasi dan aset resmi yang masih dibutuhkan.
+- Validasi informasi website yang masih memerlukan konfirmasi stakeholder.
+- Kebutuhan pengembangan di luar prioritas fase berjalan.
+
+**Documentation Note:** Hasil analisis stakeholder, kandidat requirement, keputusan sementara, dan project handover menjadi referensi pembaruan Project Master Blueprint (PMB). Informasi yang belum divalidasi tetap dicatat sebagai pending dan tidak dianggap sebagai keputusan final.
 
 ---
 
+## Project Management & Documentation
+
+Dokumentasi dan pengelolaan proyek menggunakan pembagian berikut:
+
+- **Notion:** Project Master Blueprint (PMB), strategi, SOP, dan dokumentasi proyek.
+- **GitHub:** Source code, issues, milestones, dan tracking pekerjaan.
+- **Google Drive:** Penyimpanan aset foto, video, dan dokumen pendukung.
+- **Website:** Pusat informasi digital masjid.
+
 ## Development Notes
 
-- Website berperan sebagai pusat informasi digital masjid.
-- Media sosial direncanakan sebagai saluran publikasi dan distribusi informasi.
+- Website berperan sebagai pusat informasi digital masjid (*Information Hub*).
+- Media sosial berperan sebagai kanal pemasaran dan distribusi informasi (*Marketing Channels*).
 - Pengembangan menggunakan pendekatan MVP dan iterative refinement.
 - Prioritas utama adalah kualitas informasi, kemudahan penggunaan, dan responsivitas.
 - Informasi yang belum terverifikasi tidak boleh dipublikasikan sebagai fakta.
